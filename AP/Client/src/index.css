@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Government of Arunachal Pradesh Color Scheme (Saffron-forward) */
+    --background: 40 20% 97%;
+    --foreground: 24 85% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 24 85% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 85% 16%;
+
+    /* Saffron Orange - Primary */
+    --primary: 25 95% 52%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Deep Green - Secondary */
+    --secondary: 150 55% 28%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 40 15% 92%;
+    --muted-foreground: 24 35% 40%;
+
+    --accent: 25 90% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 24 20% 88%;
+    --input: 24 20% 88%;
+    --ring: 25 95% 52%;
+
+    --radius: 0.75rem;
+
+    /* Government UI Enhancements */
+    --gradient-government: linear-gradient(135deg, hsl(25 95% 52%), hsl(30 90% 58%));
+    --gradient-accent: linear-gradient(135deg, hsl(25 95% 58%), hsl(20 90% 55%));
+    --shadow-card: 0 4px 12px hsla(24, 30%, 20%, 0.08);
+    --shadow-elevated: 0 8px 24px hsla(24, 30%, 20%, 0.12);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 24 35% 9%;
+    --foreground: 40 20% 95%;
+
+    --card: 24 30% 12%;
+    --card-foreground: 40 20% 95%;
+
+    --popover: 24 30% 12%;
+    --popover-foreground: 40 20% 95%;
+
+    --primary: 25 85% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 150 50% 35%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 24 25% 16%;
+    --muted-foreground: 40 15% 65%;
+
+    --accent: 25 85% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 24 25% 24%;
+    --input: 24 25% 24%;
+    --ring: 25 85% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+  }
+}
+
+@layer utilities {
+  .gradient-government {
+    background: var(--gradient-government);
+  }
+  
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+  
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+}
